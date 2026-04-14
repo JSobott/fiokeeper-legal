@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FioKeeper — Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
+    h1 { font-size: 1.8rem; border-bottom: 2px solid #088199; padding-bottom: 8px; }
+    h2 { font-size: 1.3rem; margin-top: 2rem; color: #088199; }
+    p, li { font-size: 0.95rem; }
+    ul { padding-left: 1.5rem; }
+    .updated { color: #666; font-size: 0.85rem; }
+    a { color: #088199; }
+  </style>
+</head>
+<body>
+  <h1>FioKeeper Privacy Policy</h1>
+  <p class="updated">Last updated: April 14, 2026</p>
+
+  <h2>1. Introduction</h2>
+  <p>FioKeeper ("the Application") is a private, single-tenant bookkeeping automation tool operated by its owner ("we", "us", or "our"). This Privacy Policy describes how the Application collects, uses, and protects data when connecting to third-party services including QuickBooks Online, Brex, and Bill.com.</p>
+
+  <h2>2. Data We Access</h2>
+  <p>The Application accesses the following data from connected services solely for the purpose of automated bookkeeping reconciliation:</p>
+  <ul>
+    <li><strong>QuickBooks Online:</strong> Chart of accounts, classes, journal entries, vendor records, and transaction data within the authorized company.</li>
+    <li><strong>Brex:</strong> Transaction records, merchant details, and card metadata for expense reconciliation.</li>
+    <li><strong>Bill.com:</strong> Invoice documents, vendor records, bill data, and payment information for accounts payable reconciliation.</li>
+  </ul>
+
+  <h2>3. How We Use Data</h2>
+  <p>Data accessed from connected services is used exclusively to:</p>
+  <ul>
+    <li>Compare and reconcile transactions across accounting systems.</li>
+    <li>Generate correction proposals for review by authorized personnel.</li>
+    <li>Classify transactions using automated rules and AI-assisted categorization.</li>
+    <li>Create journal entries and bills after explicit human approval.</li>
+    <li>Produce audit logs of all automated actions for compliance purposes.</li>
+  </ul>
+
+  <h2>4. Data Storage and Security</h2>
+  <ul>
+    <li>All data is stored locally on a privately owned and operated computer. No data is transmitted to cloud servers, third-party analytics platforms, or external storage services.</li>
+    <li>The Application runs on a secured macOS system with FileVault disk encryption enabled.</li>
+    <li>API credentials and OAuth tokens are stored in the macOS Keychain, not in application code or configuration files.</li>
+    <li>All communication with third-party APIs uses TLS encryption.</li>
+    <li>Database access is restricted to localhost connections only.</li>
+  </ul>
+
+  <h2>5. Data Sharing</h2>
+  <p>We do not sell, rent, share, or disclose any data accessed through connected services to any third party. Data is used solely for internal bookkeeping operations.</p>
+  <p>The Application sends transaction descriptions to Anthropic's Claude API for AI-assisted classification. These requests contain merchant names, transaction amounts, and general ledger account names. Anthropic's API does not retain input data for training purposes per their commercial terms of service.</p>
+
+  <h2>6. Data Retention</h2>
+  <ul>
+    <li>Transaction data and correction proposals are retained in the local database for ongoing reconciliation and audit purposes.</li>
+    <li>Audit logs are append-only and retained indefinitely for compliance.</li>
+    <li>OAuth tokens are refreshed automatically and previous tokens are overwritten, not retained.</li>
+    <li>Cached data from third-party APIs (accounts, classes, vendors) is refreshed periodically and old values are replaced.</li>
+  </ul>
+
+  <h2>7. Access Controls</h2>
+  <p>Access to the Application is restricted to authorized personnel within the organization. The Application is accessible only from the local machine (bound to 127.0.0.1) and protected by TLS.</p>
+
+  <h2>8. Your Rights</h2>
+  <p>As the sole operator of this Application, you maintain full control over all stored data. You may disconnect any third-party service at any time by revoking OAuth authorization from that service's settings, which will immediately prevent further data access.</p>
+
+  <h2>9. Changes to This Policy</h2>
+  <p>This Privacy Policy may be updated from time to time. The "Last updated" date at the top of this page indicates when the policy was last revised.</p>
+
+  <h2>10. Contact</h2>
+  <p>For questions about this Privacy Policy, contact the application owner through the <a href="https://github.com/JSobott/FioKeeper">FioKeeper GitHub repository</a>.</p>
+</body>
+</html>
